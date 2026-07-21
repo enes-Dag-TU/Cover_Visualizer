@@ -1,0 +1,92 @@
+{
+  "scenario": {
+    "name": "EO Tasking Demo",
+    "description": "Example scenario with 3 sun-synchronous EO satellites and pushbroom imaging strips.",
+    "epoch": "2026-07-18T00:00:00Z"
+  },
+  "settings": {
+    "ionAccessToken": "",
+    "startTime": "2026-07-18T08:30:00Z",
+    "stopTime": "2026-07-18T13:20:00Z",
+    "orbitSampleSeconds": 20,
+    "orbitWindowMinutes": 50,
+    "showOrbitPaths": true,
+    "showGroundTracks": true,
+    "showSensorRays": true,
+    "footprintAlpha": 0.35,
+    "pushbroomStripes": true
+  },
+  "satellites": [
+    {
+      "id": "SAT-A",
+      "name": "GOAT-EO Alpha",
+      "color": "#ff4d4d",
+      "tle": {
+        "line1": "1 39084U 13008A   26199.50000000  .00000100  00000-0  20000-4 0  9990",
+        "line2": "2 39084  98.2000  40.0000 0001000  90.0000 270.0000 14.57000000    01"
+      },
+      "imaging": [
+        {
+          "time": "2026-07-18T10:12:00Z",
+          "attitude": { "roll": 8.0, "pitch": 0.0, "yaw": 0.0 },
+          "area": [
+            { "lat": 41.20, "lon": 28.70 },
+            { "lat": 41.30, "lon": 29.30 },
+            { "lat": 40.70, "lon": 29.45 },
+            { "lat": 40.60, "lon": 28.85 }
+          ]
+        },
+        {
+          "time": "2026-07-18T10:14:30Z",
+          "area": [
+            { "lat": 39.60, "lon": 32.50 },
+            { "lat": 39.72, "lon": 33.10 },
+            { "lat": 39.10, "lon": 33.25 },
+            { "lat": 38.98, "lon": 32.65 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SAT-B",
+      "name": "GOAT-EO Bravo",
+      "color": "#4d9dff",
+      "tle": {
+        "line1": "1 40001U 14001A   26199.50000000  .00000090  00000-0  18000-4 0  9992",
+        "line2": "2 40001  97.8000 150.0000 0001200  60.0000 300.0000 15.20000000    05"
+      },
+      "imaging": [
+        {
+          "time": "2026-07-18T08:40:00Z",
+          "attitude": { "roll": -12.0, "pitch": 2.0, "yaw": 0.0 },
+          "area": [
+            { "lat": 48.90, "lon": 2.10 },
+            { "lat": 49.00, "lon": 2.70 },
+            { "lat": 48.40, "lon": 2.80 },
+            { "lat": 48.30, "lon": 2.20 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SAT-C",
+      "name": "GOAT-EO Charlie",
+      "color": "#42d977",
+      "tle": {
+        "line1": "1 40002U 14002A   26199.50000000  .00000110  00000-0  21000-4 0  9994",
+        "line2": "2 40002  98.6000 260.0000 0000900  30.0000 330.0000 14.90000000    09"
+      },
+      "imaging": [
+        {
+          "time": "2026-07-18T13:05:00Z",
+          "area": [
+            { "lat": 35.80, "lon": 139.40 },
+            { "lat": 35.92, "lon": 140.00 },
+            { "lat": 35.30, "lon": 140.12 },
+            { "lat": 35.18, "lon": 139.52 }
+          ]
+        }
+      ]
+    }
+  ]
+}
